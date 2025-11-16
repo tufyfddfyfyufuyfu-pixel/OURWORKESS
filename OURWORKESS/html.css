@@ -1,0 +1,29 @@
+.box{
+background-color: white;
+height: 200px;
+width: 200px white;
+border: 5px double red;
+border-width: 11px;
+border-top-style: solid;
+border-right-color: black;
+background-color: pink;
+
+}
+
+ul
+{
+
+}
+li{
+    background-color: slateblue;
+}
+table{
+width: 200px;
+border-collapse: collapse;
+}
+table td{
+border: 1px solid red;
+height: 40px;
+text-align: center;
+vertical-align: top;
+}
